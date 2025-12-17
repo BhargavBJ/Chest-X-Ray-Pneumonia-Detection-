@@ -79,4 +79,3 @@ This version emphasizes:
 - **EfficientNetV2-S architecture**  
 - **Why it’s chosen over others**  
 - **Training pipeline and results**
----
