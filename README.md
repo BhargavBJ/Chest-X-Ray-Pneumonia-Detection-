@@ -5,6 +5,8 @@ This project applies **transfer learning** with **EfficientNetV2-S** to detect *
 
 The model is trained and fine-tuned on the publicly available **Chest X-Ray Pneumonia Dataset** ([Kaggle link](https://www.kaggle.com/datasets/paultimothymooney/chest-xray-pneumonia)).
 
+This Project has been deployed in **[Streamlit](https://chest-x-ray-pneumonia-detection25.streamlit.app/)**. You can test the actual working of this project
+
 ---
 
 ## 🔬 Problem Statement
